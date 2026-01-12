@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Rádio Saudade FM",
+    "genre": "MPB/Flashback",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SAUDADE_FMAAC.aac",
+    "protocol": "HTTPS"
+  },
+  {
+    "id": 2,
+    "name": "Só Kakarecos Light",
+    "genre": "Romântica/Slow",
+    "url": "http://sokakarecos.ddns.net:9020/light64",
+    "protocol": "HTTP"
+  },
+  {
+    "id": 3,
+    "name": "Rádio Nostalgia FM",
+    "genre": "Hits 70s/80s",
+    "url": "http://centova2.euroti.com.br:20062/;",
+    "protocol": "HTTP"
+  },
+  {
+    "id": 4,
+    "name": "Classic Rock Florida",
+    "genre": "Classic Rock",
+    "url": "http://198.58.98.83:8258/stream",
+    "protocol": "HTTP"
+  },
+  {
+    "id": 5,
+    "name": "181.fm Awesome 80s",
+    "genre": "Pop/Dance 80s",
+    "url": "http://relay.181.fm:8000/",
+    "protocol": "HTTP"
+  }
+]
